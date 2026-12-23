@@ -8,6 +8,7 @@
 | `terms.html` | 利用規約 |
 | `style.css` | 見た目（アプリの配色：ベージュ・こげ茶） |
 | `images/` | アイコンとストアのスクリーンショット（縮小したもの） |
+| `yarikuri/` | 「年間やりくり帳」の紹介ページ（`index.html`・`lp.css`）、利用規約、プライバシーポリシー。`fonts/serif.woff2` は見出しの文字だけの Noto Serif JP（SIL OFL）。見出しを変えたら作り直す |
 | `.nojekyll` | Jekyll を通さず、置いたファイルをそのまま出す |
 
 プライバシーポリシーは https://guumana99.github.io/privacy-policy_pocketgarden/ （別のリポジトリ。Play に登録済みの URL）にリンクしている。

@@ -1,0 +1,88 @@
+/* 年間やりくり帳の紹介ページ。色と形はアプリの docs/デザイン.md（ダーク）に合わせる */
+@font-face {
+  font-family: "Yarikuri Serif";
+  src: url("fonts/serif.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  --ground: #0f1013;
+  --line: #2a2d33;
+  --ink: #edeae3;
+  --ink-soft: #a3a098;
+  --gold: #cdb37e;
+  --on-gold: #17140d;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--ground); }
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Hiragino Sans", "Noto Sans JP", "BIZ UDPGothic", "Yu Gothic", "Meiryo", sans-serif;
+  line-height: 1.8;
+}
+a { color: var(--gold); text-underline-offset: .2em; }
+a:focus-visible, .shots:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+main { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+h1, h2 { font-family: "Yarikuri Serif", "Hiragino Mincho ProN", "Yu Mincho", serif; font-weight: 500; letter-spacing: .04em; line-height: 1.4; }
+
+.hero { text-align: center; padding: 56px 0 40px; }
+.hero .icon { display: block; margin: 0 auto; border-radius: 22px; border: 1px solid var(--line); }
+h1 { margin: 24px 0 0; font-size: clamp(2rem, 9vw, 2.75rem); }
+.lead { margin: 12px 0 0; font-size: 1.0625rem; }
+.release { margin: 24px 0 0; color: var(--gold); }
+.button {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 28px;
+  border-radius: 14px;
+  background: var(--gold);
+  color: var(--on-gold);
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-decoration: none;
+}
+
+/* The pictures run past the text column to the edges of the window. */
+.shots {
+  display: flex;
+  gap: 16px;
+  margin: 0 calc(50% - 50vw);
+  padding: 0 max(24px, calc(50vw - 336px)) 16px;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding: 0 max(24px, calc(50vw - 336px));
+  scrollbar-color: var(--line) transparent;
+}
+.shots img {
+  flex: none;
+  width: min(68vw, 280px);
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  scroll-snap-align: start;
+}
+
+main > section:not(.hero) { margin-top: 32px; padding-top: 32px; }
+main > section:not(.hero) + section { border-top: 1px solid var(--line); }
+h2 { margin: 0 0 16px; font-size: 1.5rem; }
+section p { margin: 0 0 12px; }
+.note { color: var(--ink-soft); font-size: .875rem; }
+
+.who { margin: 0; padding: 0; list-style: none; }
+.who li { padding-left: 1.5em; margin: 8px 0; position: relative; }
+.who li::before { content: ""; position: absolute; left: 0; top: .9em; width: .75em; height: 1px; background: var(--gold); }
+
+.features { margin: 0; display: grid; gap: 24px 32px; }
+.features dt { font-weight: 700; }
+.features dd { margin: 4px 0 0; color: var(--ink-soft); font-size: .9375rem; }
+@media (min-width: 640px) { .features { grid-template-columns: 1fr 1fr; } }
+
+footer { margin-top: 48px; padding: 28px 24px 40px; border-top: 1px solid var(--line); text-align: center; color: var(--ink-soft); font-size: .875rem; }
+footer p { margin: 6px 0; overflow-wrap: anywhere; }
+footer .links a { display: inline-block; padding: 8px 12px; }
