@@ -35,10 +35,10 @@ h1, h2 { font-family: "Yarikuri Serif", "Hiragino Mincho ProN", "Yu Mincho", ser
 .hero .icon { display: block; margin: 0 auto; border-radius: 22px; border: 1px solid var(--line); }
 h1 { margin: 24px 0 0; font-size: clamp(2rem, 9vw, 2.75rem); }
 .lead { margin: 12px 0 0; font-size: 1.0625rem; }
-.release { margin: 24px 0 0; color: var(--gold); }
+.release { margin: 20px 0 0; color: var(--gold); }
 .button {
   display: inline-block;
-  margin-top: 28px;
+  margin-top: 16px;
   padding: 14px 28px;
   border-radius: 14px;
   background: var(--gold);
